@@ -1,0 +1,4 @@
+github.com/fiorix/go-diameter/v4 v4.1.0 h1:BLnx7qodfPCkHdDenlSBSikKBHJ9KECKPDRmUsTsVeY=
+github.com/fiorix/go-diameter/v4 v4.1.0/go.mod h1:QFFTA9ZuwtvbLZvJ51KA212SHBwprxuTuX540iCTYEM=
+github.com/ishidawataru/sctp v0.0.0-20251114114122-19ddcbc6aae2 h1:36qep4gxKs+JgeHGWeQ040RyZdt9kQlLglL1rFVn/oQ=
+github.com/ishidawataru/sctp v0.0.0-20251114114122-19ddcbc6aae2/go.mod h1:co9pwDoBCm1kGxawmb4sPq0cSIOOWNPT4KnHotMP1Zg=
